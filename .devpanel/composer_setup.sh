@@ -3,7 +3,7 @@ set -eu -o pipefail
 cd $APP_ROOT
 
 # Create required composer.json and composer.lock files
-time composer create-project -n --no-plugins --no-install drupal/recommended-project
+time composer create-project -n --no-plugins --no-install drupal/recommended-project:^11
 cp -r recommended-project/* ./
 rm -rf recommended-project
 
